@@ -18,4 +18,4 @@ The encoder channels were connected to timer interrupts when they should have be
 ### Solution
 description soon
 
-![PWM Right Motor](https://github.com/Elipsit/STM32-ROMI/blob/master/Altium/Reworks)
+![PWM Right Motor](https://github.com/Elipsit/STM32-ROMI/blob/master/Altium/Reworks/3-PWMR_PCB.png)

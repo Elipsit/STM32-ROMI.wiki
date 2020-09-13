@@ -41,9 +41,24 @@ description soon
 
 ![ENCR_CHA](https://github.com/Elipsit/STM32-ROMI/blob/master/Altium/Reworks/Rework%20Pics/6-ENCR_CHA.png)
 
-## 4 -Encoder Right CHB
+## 6 -Encoder Right CHB
 
 ### Solution
 description soon
 
 ![ENCR_CHB](https://github.com/Elipsit/STM32-ROMI/blob/master/Altium/Reworks/Rework%20Pics/7-ENCR_CHB.png)
+
+## 7 -Sonar Trigger
+
+### Solution
+description soon
+
+![TRIGL](https://github.com/Elipsit/STM32-ROMI/blob/master/Altium/Reworks/Rework%20Pics/8-TRIGL.png)
+
+## 8 -Sonar Echo
+
+### Solution
+description soon
+
+![ECHOL](https://github.com/Elipsit/STM32-ROMI/blob/master/Altium/Reworks/Rework%20Pics/9-ECHOL.png)
+

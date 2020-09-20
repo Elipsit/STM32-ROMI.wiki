@@ -9,6 +9,7 @@ This board has a connector (CN6) for an ESP-01 that is designed to be flashed wi
 **The following ESP-01 instructions were copied from the [ESP-LINK](https://github.com/jeelabs/esp-link) github:**
 
 ## ESP-01
+![ESP-01](https://github.com/Elipsit/STM32-ROMI/blob/master/Pics/ESP8266/ESP-01-Pin-Out.png)
 ### Hardware configuration for normal operation
 
 This firmware is designed for any esp8266 module.
@@ -26,6 +27,19 @@ To flash firmware onto the esp8266 via the serial port the following must be obs
   to enter normal run mode
 - GPIO2 must be high (pull-up resistor)
 - GPIO15 must be low (pull-down resistor)
+
+## ESP-12
+I like to use the Wemos D1 since it has a usb to serial chip
+![Wemos D1](https://github.com/Elipsit/STM32-ROMI/blob/master/Pics/ESP8266/esp8266-wemos-d1-mini-pinout.png)
+
+The recommended connections for an esp-12 module are:
+
+URXD: connect to TX of microcontroller
+UTXD: connect to RX of microcontroller
+GPIO12: connect to RESET of microcontroller
+GPIO13: connect to ISP of LPC/ARM microcontroller (not used with Arduino/AVR)
+GPIO0: either a 1k-10k pull-up resistor to 3.3v or a green "conn" LED via a 1k-2.2k resistor to 3.3V (indicates wifi status)
+GPIO2: either a 1k-10k pull-up resistor to 3.3v or a yellow "ser" LED via a 1k-2.2k resistor to 3.3V (indicates serial activity)
 
 ### Initial serial flashing
 

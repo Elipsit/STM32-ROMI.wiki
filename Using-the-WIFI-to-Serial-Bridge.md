@@ -34,12 +34,30 @@ I like to use the Wemos D1 since it has a usb to serial chip
 
 The recommended connections for an esp-12 module are:
 
-URXD: connect to TX of microcontroller
-UTXD: connect to RX of microcontroller
-GPIO12: connect to RESET of microcontroller
-GPIO13: connect to ISP of LPC/ARM microcontroller (not used with Arduino/AVR)
-GPIO0: either a 1k-10k pull-up resistor to 3.3v or a green "conn" LED via a 1k-2.2k resistor to 3.3V (indicates wifi status)
-GPIO2: either a 1k-10k pull-up resistor to 3.3v or a yellow "ser" LED via a 1k-2.2k resistor to 3.3V (indicates serial activity)
+- URXD: connect to TX of microcontroller
+- UTXD: connect to RX of microcontroller
+- GPIO12: connect to RESET of microcontroller
+- GPIO13: connect to ISP of LPC/ARM microcontroller (not used with Arduino/AVR)
+- GPIO0: either a 1k-10k pull-up resistor to 3.3v or a green "conn" LED via a 1k-2.2k
+  resistor to 3.3V (indicates wifi status)
+- GPIO2: either a 1k-10k pull-up resistor to 3.3v or a yellow "ser" LED via a 1k-2.2k
+  resistor to 3.3V (indicates serial activity)
+
+At boot time the esp8266 ROM outputs a boot message on UTXD, this can cause problems to the attached
+microcontroller. If you need to avoid this, you can configure esp-link to swap the uart pins.
+You should then connect the esp-12 module as follows and choose the "swap_uart" pin assignment
+in the esp-link web interface:
+
+- GPIO13: connect to TX of microcontroller
+- GPIO15: connect to RX of microcontroller and use a pull-down to ensure proper booting
+- GPIO12: connect to RESET of microcontroller
+- GPIO14: connect to ISP of LPC/ARM microcontroller (not used with Arduino/AVR)
+- GPIO0: either a 1k-10k pull-up resistor to 3.3v or a green "conn" LED via a 1k-2.2k
+  resistor to 3.3V (indicates wifi status)
+- GPIO2: either a 1k-10k pull-up resistor to 3.3v or a yellow "ser" LED via a 1k-2.2k
+  resistor to 3.3V (indicates serial activity)
+
+The GPIO pin assignments can be changed dynamically in the web UI and are saved in flash.
 
 ### Initial serial flashing
 

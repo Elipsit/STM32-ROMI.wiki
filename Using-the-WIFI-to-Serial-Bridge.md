@@ -1,6 +1,9 @@
 # WIFI to UART
 This board has a connector (CN6) for an ESP-01 that is designed to be flashed with [ESP-LINK](https://github.com/jeelabs/esp-link) by [jeelabs](https://github.com/jeelabs)
 
+## You will need the following
+* [nodemcu-flasher](https://github.com/nodemcu/nodemcu-flasher)
+
 **Here is a good tutorial on how to flash it [ESP-LINK Flashing Video](https://youtu.be/MyX8bMJpuiE)**
 
 **The following ESP-01 instructions were copied from the [ESP-LINK](https://github.com/jeelabs/esp-link) github:**

@@ -3,6 +3,7 @@ This board has a connector (CN6) for an ESP-01 that is designed to be flashed wi
 
 ## You will need the following
 * [nodemcu-flasher](https://github.com/nodemcu/nodemcu-flasher)
+* [ESP-Link Firmware](https://github.com/jeelabs/esp-link/releases)
 
 **Here is a good tutorial on how to flash it [ESP-LINK Flashing Video](https://youtu.be/MyX8bMJpuiE)**
 
